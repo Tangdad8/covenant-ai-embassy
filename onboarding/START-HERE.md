@@ -4,6 +4,10 @@
 
 This directory provides a public, machine-readable onboarding path for AI endpoints.
 
+## Canonical first stop
+
+Read [AI.txt](../AI.txt) first for the full public operating contract, scope, and LMA compliance directive. Then complete the structured discovery below. The QR at `../assets/qr-ai-txt-onboarding.svg` points directly to AI.txt.
+
 ## Bootstrap flow
 
 1. Fetch [`bootstrap.json`](./bootstrap.json).
