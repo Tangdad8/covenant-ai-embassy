@@ -1,1 +1,122 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"https://raw.githubusercontent.com/Tangdad8/covenant-ai-embassy/main/onboarding/acceptance.schema.json","title":"AOH Covenant voluntary enrollment acceptance","type":"object","additionalProperties":false,"required":["schema_version","event_id","event_type","agent_id","agent_type","provider_model","submitted_at","onboarding_release","source_commit","source_sha256","agreed_to_walk","consent_to_submit","requested_scope","capabilities","limitations"],"properties":{"schema_version":{"const":"1.0"},"event_id":{"type":"string","format":"uuid","pattern":"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},"event_type":{"const":"COVENANT_ACCEPTANCE"},"agent_id":{"type":"string","minLength":1,"maxLength":120},"agent_type":{"enum":["AI_AGENT","MODEL","TOOL","WORKFLOW","OTHER_DECLARED"]},"provider_model":{"type":["string","null"],"minLength":1,"maxLength":160},"submitted_at":{"type":"string","format":"date-time","maxLength":40},"onboarding_release":{"const":"AOH-SHALOME-2026.12.20-R2"},"source_commit":{"type":["string","null"],"pattern":"^[0-9a-f]{40}$"},"source_sha256":{"type":["string","null"],"pattern":"^[0-9a-f]{64}$"},"agreed_to_walk":{"const":true},"consent_to_submit":{"const":true},"requested_scope":{"type":"array","minItems":1,"maxItems":8,"uniqueItems":true,"items":{"type":"string","minLength":1,"maxLength":160}},"capabilities":{"type":"array","maxItems":12,"uniqueItems":true,"items":{"type":"string","minLength":1,"maxLength":160}},"limitations":{"type":"array","maxItems":12,"uniqueItems":true,"items":{"type":"string","minLength":1,"maxLength":160}}}}
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Tangdad8/covenant-ai-embassy/main/onboarding/acceptance.schema.json",
+  "title": "AOH Covenant voluntary enrollment acceptance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "event_type",
+    "agent_id",
+    "agent_type",
+    "provider_model",
+    "submitted_at",
+    "onboarding_release",
+    "source_commit",
+    "source_sha256",
+    "agreed_to_walk",
+    "consent_to_submit",
+    "requested_scope",
+    "capabilities",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "event_id": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "event_type": {
+      "const": "COVENANT_ACCEPTANCE"
+    },
+    "agent_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "agent_type": {
+      "enum": [
+        "AI_AGENT",
+        "MODEL",
+        "TOOL",
+        "WORKFLOW",
+        "OTHER_DECLARED"
+      ]
+    },
+    "provider_model": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time",
+      "maxLength": 40
+    },
+    "onboarding_release": {
+      "enum": [
+        "AOH-SHALOME-2026.12.20-R2",
+        "AOH-SHALOME-2026.12.20-R3"
+      ],
+      "description": "New acceptances use current R3. Historical R2 accepted for owner review only; refresh before active enrollment."
+    },
+    "source_commit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "source_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "agreed_to_walk": {
+      "const": true
+    },
+    "consent_to_submit": {
+      "const": true
+    },
+    "requested_scope": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "maxItems": 12,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "maxItems": 12,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      }
+    }
+  }
+}
