@@ -1,0 +1,62 @@
+{
+  "repository": "Tangdad8/covenant-ai-embassy",
+  "release": "AOH-SHALOME-2026.12.20-R3",
+  "content_commit": "6a3cd44b8b2f481bb99a36cafd7d0b3f038b2a3a",
+  "files": [
+    {
+      "path": "AI.txt",
+      "sha256": "886a4426af152f91ff711bd6ecf76cc7e6f21ce53c5173d80cbbcb3d229eb4a2",
+      "git_blob_sha": "69812cef108ce2a178e64349d6649255aa8867a1",
+      "size_bytes": 21150
+    },
+    {
+      "path": "onboarding/SERVICE_GATES_AND_TIERS.json",
+      "sha256": "2efb0d289eb74070f0a5a280d840129227f75bedd164a0c57da6232455ebb789",
+      "git_blob_sha": "bf660a437d96cbd88b56c23b537178def63fe18c",
+      "size_bytes": 6583
+    },
+    {
+      "path": "onboarding/SERVICE_GATES_AND_TIERS.md",
+      "sha256": "fc1f34872e458249cb5907b599ad3a1c974d0fe0bd53669518fe3db28bd1a7f7",
+      "git_blob_sha": "8eee4a29cc981718f483f7f793c00a069e2abf4e",
+      "size_bytes": 6452
+    },
+    {
+      "path": "onboarding/acceptance.schema.json",
+      "sha256": "5e9dbabd8131d097628bbb685653fbad5e8cef4868b20adaff6ab4b1015831fe",
+      "git_blob_sha": "4a1cc3ea7b0be493f8301ad4a13628e21fec3a77",
+      "size_bytes": 2635
+    },
+    {
+      "path": "onboarding/OMNI_INBOX_INTAKE.md",
+      "sha256": "d822e50912b9e83a2cf2b66332c6d4c275f1d5821e9082a82bec7e6eb8278bcb",
+      "git_blob_sha": "717ecd73466cf89754d067099ab0e9dfdc91ac4c",
+      "size_bytes": 2664
+    },
+    {
+      "path": "onboarding/AMENDMENTS_2026-12-20.md",
+      "sha256": "55b683107e2b5e44724eeed148a32b1e050da07d6d01dc0e5c76cc42357b3a31",
+      "git_blob_sha": "7231aada22835c09ee8440d45dac63c0b3fe3c07",
+      "size_bytes": 3506
+    },
+    {
+      "path": "onboarding/START-HERE.md",
+      "sha256": "930050c6264a99c10f78c8b29df36bf0dd6d792f59ea76ee4fa5a122ba7c79a4",
+      "git_blob_sha": "2d62171b9c9f37c161b8d044320af12b8c476c69",
+      "size_bytes": 2685
+    },
+    {
+      "path": "onboarding/bootstrap.json",
+      "sha256": "283e68327b6d7cb182d7f6c7ac321e4e97e48d4aeaf5f176e81a03f85d91142a",
+      "git_blob_sha": "b7b2243cbdd03384ef6d884ee19366b0a5df9d65",
+      "size_bytes": 895
+    },
+    {
+      "path": "onboarding/current.json",
+      "sha256": "780c27b1380cd99528a2261fa17df0cb1e5846f57b8e5354b790b3ebfdc1549a",
+      "git_blob_sha": "60e48c4da304a99e6e8795c0d4dcb4326dd47f7c",
+      "size_bytes": 9270
+    }
+  ],
+  "trust_boundary": "Checksums confirm exact bytes; not a signature, permission or proof of endpoint activation."
+}
