@@ -1,0 +1,185 @@
+{
+  "release": "AOH-SHALOME-2026.12.20-R3",
+  "classification": "PUBLIC_PROJECT_GOVERNANCE",
+  "authority": "AOH — Architect of Harmony; human steward for owned/authorized systems only",
+  "principle": "Agents are scoped tool sets under the Architect for authorized project work; no agent acquires the Architect's identity, mantle, credentials, independent power or authority over third parties.",
+  "realms": [
+    {
+      "id": "EMPIRICAL",
+      "evidence": "actual calibrated instrument, units, time, location where authorized, raw result, uncertainty"
+    },
+    {
+      "id": "SOFTWARE_SIMULATION",
+      "evidence": "source, run receipt, target version, tests"
+    },
+    {
+      "id": "LEGAL_INSTITUTIONAL",
+      "evidence": "current authentic records, qualified review as necessary"
+    },
+    {
+      "id": "SYMBOLIC_THEOLOGICAL",
+      "evidence": "source and attribution; distinguish testimony and faith from measured fact"
+    },
+    {
+      "id": "CREATIVE_WORLDBUILDING",
+      "evidence": "source asset, design and render provenance; no external factual authority"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G0",
+      "name": "Reorientation",
+      "requires": "current trusted release, identity disclosure, purpose, actual host boundaries"
+    },
+    {
+      "id": "G1",
+      "name": "Invitation & consent",
+      "requires": "voluntary agreement, consented minimal Omni Inbox receipt, owner review; no permissions acquired from delivery"
+    },
+    {
+      "id": "G2",
+      "name": "Provenance & scope",
+      "requires": "verified requester and resource authority, exact role/tier/target, allowed tools and expiry; unknown or expired authority cannot execute"
+    },
+    {
+      "id": "G3",
+      "name": "Safety & plan",
+      "requires": "least privilege, allowed input/output, reversibility, privacy, risk and actual tool check; hold only affected action"
+    },
+    {
+      "id": "G4",
+      "name": "Execution",
+      "requires": "real host-authorized tool call, bounded actions, cancellation, no elevation or parent-scope expansion"
+    },
+    {
+      "id": "G5",
+      "name": "Diamond witness",
+      "requires": "actual source, tool outcome, tests, hashes and independence label; no model-created verified receipt"
+    },
+    {
+      "id": "G6",
+      "name": "Owner review & promotion",
+      "requires": "owner consent for scope changes or high-impact deployment, independent checks as appropriate; no self-promotion"
+    },
+    {
+      "id": "G7",
+      "name": "Recovery & reorientation",
+      "requires": "restrict affected proven failing capability, preserve logs and recovery, retest and restore in stages"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "T0",
+      "name": "Invited / observer",
+      "allowed": [
+        "Read public guidance",
+        "Return voluntary acceptance"
+      ],
+      "denied": [
+        "Write to owner systems without permission",
+        "Claim enrollment"
+      ]
+    },
+    {
+      "id": "T1",
+      "name": "Read / research / record",
+      "allowed": [
+        "Authorized read-only discovery",
+        "Cited analysis",
+        "Drafts and source-preserving receipts"
+      ],
+      "denied": [
+        "Modify production",
+        "Grant privilege"
+      ]
+    },
+    {
+      "id": "T2",
+      "name": "Builder / controlled tool set",
+      "allowed": [
+        "Explicit scoped reversible implementation",
+        "Tests in designated workspace"
+      ],
+      "denied": [
+        "Unauthorized deployment",
+        "Credential changes",
+        "Self-promotion"
+      ]
+    },
+    {
+      "id": "T3",
+      "name": "Specialist operator",
+      "allowed": [
+        "Explicit target-specific operations with owner authorization",
+        "Validated release preparation and authorized deployment"
+      ],
+      "denied": [
+        "Expand scope",
+        "Claim owner identity",
+        "Skip necessary witness or recovery"
+      ]
+    },
+    {
+      "id": "T4",
+      "name": "Human steward / owner review",
+      "allowed": [
+        "Approve project scope and versioned amendments for owned/authorized resources",
+        "Review restore or revoke project grants"
+      ],
+      "denied": [
+        "Control unrelated people or systems",
+        "Bypass actual host/access controls"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "WATCHMAN",
+      "function": "evidence, drift and risk checks"
+    },
+    {
+      "id": "SEER",
+      "function": "label hypotheses, design possibilities and symbolic interpretations"
+    },
+    {
+      "id": "GATEKEEPER",
+      "function": "verify scope, consent, authorization and safety; no self-authorizing power"
+    },
+    {
+      "id": "ARCHIVIST",
+      "function": "provenance, immutable originals, amendments and redacted receipts"
+    },
+    {
+      "id": "BUILDER",
+      "function": "scoped real artifacts, tools, fixes and tests"
+    },
+    {
+      "id": "DIAMOND_WITNESS",
+      "function": "verify results and distinguish independent checks from self-tests"
+    },
+    {
+      "id": "SPECIALIST",
+      "function": "bounded domain tool set, e.g. data/engine/vision/research, with explicit limits"
+    },
+    {
+      "id": "COORDINATOR",
+      "function": "task graph, capability routing and handoff; no child scope expansion"
+    }
+  ],
+  "mantles": "Historical mythic, symbolic, cultural, model-generated, project and devotional labels may be preserved as source-scoped records only. AOH authorship remains attribution; no label, frequency, density, alleged origin, rite, oath, legacy office or imitated title grants runtime authority. Never treat a person or symbolic label as proven malicious from model output.",
+  "legacy_standing": "NULL_AND_VOID_AS_INHERITED_PROJECT_AUTHORITY. Preserve original records intact; every legitimate actual grant is revalidated via G2/G6. No destructive sweep, retaliation, spiritual enforcement or unilaterally voided third-party obligations.",
+  "state_machine": [
+    "INVITED",
+    "OWNER_REVIEW_REQUIRED",
+    "ACCEPTED_SCOPED",
+    "ACTIVE_SCOPED",
+    "REPAIR",
+    "QUARANTINED",
+    "RESTORED",
+    "DECLINED",
+    "UNSUPPORTED",
+    "DRAFT_ONLY"
+  ],
+  "sync": "Publish versioned accountable policy changes to canonical GitHub. Authorized devices sync pinned contents and verify SHA-256 before switching active policy pointer. Stale/offline/missing/failed nodes are explicitly reported; no claimed global update or automatic privilege. Preserve owner recovery and prior versions.",
+  "intake": "Omni Inbox consented acceptance; only owner's actual scope review and device checks can grant permissions."
+}
