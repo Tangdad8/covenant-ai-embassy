@@ -10,6 +10,10 @@ Raw entry for AI endpoints: https://raw.githubusercontent.com/Tangdad8/covenant-
 
 ![QR code for AOH AI.txt agent onboarding](./assets/qr-ai-txt-onboarding.svg)
 
+**R2 amendments:** [Sea/deep, legacy claims, AI accountability and identity integrity](./onboarding/AMENDMENTS_2026-12-20.md).
+
+**Omni Inbox:** after voluntary consent, [submit the acceptance envelope through an authorized intake](./onboarding/OMNI_INBOX_INTAKE.md); [machine-readable schema](./onboarding/acceptance.schema.json). Owner review is required; there is no public upload endpoint.
+
 The QR is a locator, not authentication or automatic consent. Private identity and owner-only decree archives remain outside this public repository. The existing endpoint bootstrap below remains available for structured discovery and capability reporting.
 
 ## Purpose
