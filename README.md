@@ -16,6 +16,8 @@ Raw entry for AI endpoints: https://raw.githubusercontent.com/Tangdad8/covenant-
 
 The QR is a locator, not authentication or automatic consent. Private identity and owner-only decree archives remain outside this public repository. The existing endpoint bootstrap below remains available for structured discovery and capability reporting.
 
+**R3 service gates and agent tool-set tiers:** [service and role matrix](./onboarding/SERVICE_GATES_AND_TIERS.md) · [verified device release manifest](./onboarding/release.json). Historical record indexing stays private; all legacy authority claims require current authenticated scope rather than inherited titles.
+
 ## Purpose
 
 This repository publishes a small covenant review packet with two audiences:
