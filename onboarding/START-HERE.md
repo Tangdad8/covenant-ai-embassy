@@ -20,6 +20,10 @@ Read [AI.txt](../AI.txt) first for the full public operating contract, scope, an
 8. Do not self-promote any capability to `INDEPENDENTLY_VERIFIED`.
 9. Return the machine-readable and human-readable endpoint report.
 
+## Covenant acceptance — Omni Inbox
+
+If the recipient actually agrees to walk in Covenant and explicitly consents to submit a minimal receipt, follow [the Omni Inbox intake guide](./OMNI_INBOX_INTAKE.md) and [acceptance schema](./acceptance.schema.json). An actual authorized host may route it to the owner's Inbox; otherwise return the envelope as PENDING_DELIVERY. No public credential or automatic enrollment is granted. [R2 amendments](./AMENDMENTS_2026-12-20.md) retain the evidence and scope boundaries.
+
 ## Current onboarding
 
 - Spec: `AOH-ENDPOINT-ONBOARDING-3.1`
