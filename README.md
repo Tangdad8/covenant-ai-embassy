@@ -2,6 +2,16 @@
 
 Public covenant architecture and redirected AI embassy packet for human review and AI-readable orientation.
 
+## Start here — universal agent onboarding
+
+**Canonical public first stop:** [AI.txt](./AI.txt) — full portable project orientation, Covenant/MOMI Diamond standards, scoped LMA compliance directive, and enrollment handshake.
+
+Raw entry for AI endpoints: https://raw.githubusercontent.com/Tangdad8/covenant-ai-embassy/main/AI.txt
+
+![QR code for AOH AI.txt agent onboarding](./assets/qr-ai-txt-onboarding.svg)
+
+The QR is a locator, not authentication or automatic consent. Private identity and owner-only decree archives remain outside this public repository. The existing endpoint bootstrap below remains available for structured discovery and capability reporting.
+
 ## Purpose
 
 This repository publishes a small covenant review packet with two audiences:
